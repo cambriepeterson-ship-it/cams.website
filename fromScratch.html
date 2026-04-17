@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Vocal Journey</title>
+
+    <link rel="stylesheet" href="css/mystyles.css">
+</head>
+
+<body class="pink-theme">
+
+<div class="nav-bar">
+    <a href="index.html">Home</a>
+    <a href="#vocal-data">Vocal Data</a>
+</div>
+
+<div class="header-section">
+    <h1>Life on the High Note</h1>
+    <p>Exploring the art, science, and practice of professional singing.</p>
+</div>
+
+<div class="main-container">
+
+    <h2>Developing a Vocal Routine</h2>
+    <p>Becoming a proficient singer requires more than talent—it requires structure and discipline.</p>
+
+    <ol>
+        <li>Daily Warm-up Routine
+            <ul>
+                <li>Lip trills and sirens</li>
+                <li>Solfège scales</li>
+                <li>Vowel exercises</li>
+            </ul>
+        </li>
+        <li>Repertoire Study</li>
+        <li>Performance Preparation</li>
+    </ol>
+
+    <div class="media-box">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&q=80&w=1000">
+        <p class="caption">The stage is where technique meets emotion.</p>
+    </div>
+
+    <div class="video-wrapper">
+        <iframe 
+            width="560" 
+            height="315" 
+            src="https://www.youtube.com/embed/0Sxs_-MXKFo"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <hr>
+
+    <h2 id="vocal-data">The Data of Music</h2>
+    <p>Explore global music trends through this interactive visualization.</p>
+
+
+  <div class="tableau-container">
+    <div class='tableauPlaceholder' id='vizTableau'>
+        <noscript>
+            <a href='#'>
+                <img alt='Tableau Viz'
+                src='https://public.tableau.com/static/images/UN/UnlockYourMusicalPotentialwithMusicLessonsArcadia/Sheet1/1.png'>
+            </a>
+        </noscript>
+
+        <object class='tableauViz'>
+            <param name='host_url' value='https://public.tableau.com/' />
+            <param name='embed_code_version' value='3' />
+            <param name='path' value='views/UnlockYourMusicalPotentialwithMusicLessonsArcadia/Sheet1' />
+            <param name='toolbar' value='yes' />
+        </object>
+    </div>
+</div>
+
+<script>
+var divElement = document.getElementById('vizTableau');
+var vizElement = divElement.getElementsByTagName('object')[0];
+
+vizElement.style.width = '100%';
+vizElement.style.height = '650px';
+
+var scriptElement = document.createElement('script');
+scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+divElement.appendChild(scriptElement);
+</script>
+
+</div>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">Back to Home</a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ai.html">AI Page</a></li>
+            <li><a href="fromScratch.html">From Scratch</a></li>
+        </ul>
+    </div>
+</nav>
+
+</body>
+</html>

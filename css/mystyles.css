@@ -1,0 +1,96 @@
+/* ===== PINK AESTHETIC THEME ===== */
+
+body.pink-theme {
+    background: linear-gradient(to bottom, #ffe4ec, #fff7fa);
+    font-family: 'Poppins', 'Helvetica Neue', sans-serif;
+}
+
+/* NAV BAR */
+.pink-theme .nav-bar {
+    background: #ffb6c1;
+    border-bottom: 2px solid #ffc0cb;
+}
+
+.pink-theme .nav-bar a {
+    color: white;
+    font-weight: 600;
+}
+
+.pink-theme .nav-bar a:hover {
+    color: #fff0f5;
+}
+
+/* HEADER */
+.pink-theme .header-section {
+    background: linear-gradient(rgba(255,182,193,0.7), rgba(255,105,180,0.7)),
+        url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&q=80&w=1600');
+    background-size: cover;
+    background-position: center;
+}
+
+.pink-theme .header-section h1 {
+    font-size: 3.2rem;
+    color: white;
+}
+
+.pink-theme .header-section p {
+    color: #fff;
+}
+
+/* MAIN CARD */
+.pink-theme .main-container {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(255,182,193,0.4);
+}
+
+/* HEADINGS */
+.pink-theme h2 {
+    color: #ff69b4;
+}
+
+/* LISTS */
+.pink-theme ol li {
+    margin-bottom: 10px;
+}
+
+/* IMAGE */
+.pink-theme .media-box img {
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(255,182,193,0.5);
+}
+
+/* VIDEO */
+.pink-theme .video-wrapper iframe {
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(255,182,193,0.5);
+}
+
+/* TABLEAU */
+.pink-theme .tableau-container {
+    border-radius: 20px;
+    padding: 10px;
+    background: #fff0f5;
+}
+
+/* FOOTER */
+.pink-theme .navbar {
+    background: #ffb6c1;
+}
+
+.pink-theme .nav-logo,
+.pink-theme .nav-links a {
+    color: white;
+}
+
+.pink-theme .nav-links a:hover {
+    color: #fff0f5;
+}
+
+/* LITTLE AESTHETIC TOUCHES */
+.pink-theme hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, #ffb6c1, #ff69b4);
+    margin: 30px 0;
+}
